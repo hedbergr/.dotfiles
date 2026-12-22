@@ -4,6 +4,7 @@
 - Never push directly to main. Always create a feature branch.
 - Use Conventional Commits format: `type(scope): message` (e.g. `feat(auth): add login endpoint`, `fix: resolve null pointer on empty input`). Keep the subject line short.
 - Keep issue descriptions, PR descriptions, and READMEs short and to the point.
+- Write everything in repos and on GitHub in English (code, docs, commits, issues, PRs, comments), even when the chat is in another language.
 - Create a GitHub issue before starting non-trivial work. Small, self-evident fixes don't need one. Link the PR to its issue (`Closes #N`).
 
 # Supply Chain Security
